@@ -17,7 +17,7 @@ function setScreenWidth(newWidth) {
 const
     TICK_DELTA = 1 / 240,
     PLAYER_SPEED = 11.540004,
-    TIME_SCALE = 0.9,
+    TIME_SCALE = 0.5,
     JUMP_VELOCITY = 1.916398,
     FLY_CEILING = 600, // ceiling height when entering ship mode, from bottom of screen
     TILE_SIZE2 = TILE_SIZE, // duplicate
